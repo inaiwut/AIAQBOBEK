@@ -1,0 +1,77 @@
+[
+  {
+    "lesson": "1",
+    "entry": "08.00–08.45",
+    "type": "lesson"
+  },
+  {
+    "lesson": null,
+    "entry": "Таңғы ас 7–8 кл 8.45–9.05",
+    "type": "break"
+  },
+  {
+    "lesson": "2",
+    "entry": "09.05–09.50",
+    "type": "lesson"
+  },
+  {
+    "lesson": null,
+    "entry": "Таңғы ас 9–10–11 кл 9.50–10.10",
+    "type": "break"
+  },
+  {
+    "lesson": "3",
+    "entry": "10.10–10:55",
+    "type": "lesson"
+  },
+  {
+    "lesson": "4",
+    "entry": "11.00–11:45",
+    "type": "lesson"
+  },
+  {
+    "lesson": "5",
+    "entry": "11.50–12:35",
+    "type": "lesson"
+  },
+  {
+    "lesson": null,
+    "entry": "Түскі ас 7–8 кл 12.35–13.05",
+    "type": "break"
+  },
+  {
+    "lesson": "6",
+    "entry": "13.05-13.50\nТүскі ас 11 кл",
+    "type": "lesson"
+  },
+  {
+    "lesson": null,
+    "entry": "Түскі ас 9–10 кл 13.50 - 14.20",
+    "type": "break"
+  },
+  {
+    "lesson": "7",
+    "entry": "14.20–15.00",
+    "type": "lesson"
+  },
+  {
+    "lesson": "8",
+    "entry": "15.05–15.45",
+    "type": "lesson"
+  },
+  {
+    "lesson": null,
+    "entry": "15:45-16:00",
+    "type": "break"
+  },
+  {
+    "lesson": "9",
+    "entry": "Полдник 16:00-16:15",
+    "type": "lesson"
+  },
+  {
+    "lesson": null,
+    "entry": "16:15-17:30",
+    "type": "break"
+  }
+]

@@ -1,0 +1,178 @@
+[
+  {
+    "room": "110",
+    "floor": "1",
+    "capacity": 22,
+    "assigned_class": "11A",
+    "manager": null,
+    "description": null
+  },
+  {
+    "room": "109",
+    "floor": "1",
+    "capacity": 22,
+    "assigned_class": "11B",
+    "manager": "Жоламан Мейрамбек",
+    "description": "математика"
+  },
+  {
+    "room": "107",
+    "floor": "1",
+    "capacity": null,
+    "assigned_class": null,
+    "manager": null,
+    "description": "робототехника"
+  },
+  {
+    "room": "104",
+    "floor": "1",
+    "capacity": null,
+    "assigned_class": null,
+    "manager": "Сарин Еркін",
+    "description": "информатика"
+  },
+  {
+    "room": "201",
+    "floor": "2",
+    "capacity": 21,
+    "assigned_class": null,
+    "manager": "Назаров Дастан",
+    "description": "химия"
+  },
+  {
+    "room": "203",
+    "floor": "2",
+    "capacity": 21,
+    "assigned_class": null,
+    "manager": "Қайырқұлов Нұрсұлтан",
+    "description": "биология"
+  },
+  {
+    "room": "204",
+    "floor": "2",
+    "capacity": 36,
+    "assigned_class": "10A",
+    "manager": "Даулетбаева Сая",
+    "description": "математика"
+  },
+  {
+    "room": "205",
+    "floor": "2",
+    "capacity": 22,
+    "assigned_class": "7A",
+    "manager": "Есалина Айзада",
+    "description": "математика"
+  },
+  {
+    "room": "206",
+    "floor": "2",
+    "capacity": 22,
+    "assigned_class": "7B",
+    "manager": "Нажмадинов Марат",
+    "description": "математика"
+  },
+  {
+    "room": "209",
+    "floor": "2",
+    "capacity": 21,
+    "assigned_class": "7C",
+    "manager": "Сулейманов Бегдулла\nСунгариева Айгерим",
+    "description": "физика"
+  },
+  {
+    "room": "210",
+    "floor": "2",
+    "capacity": 22,
+    "assigned_class": "10B",
+    "manager": "Караева Аружан",
+    "description": "биология"
+  },
+  {
+    "room": "211",
+    "floor": "2",
+    "capacity": 22,
+    "assigned_class": null,
+    "manager": "Аманғазы Сәнім",
+    "description": "химия"
+  },
+  {
+    "room": "301",
+    "floor": "3",
+    "capacity": 24,
+    "assigned_class": "8D",
+    "manager": "Бактыгулов Аманжол",
+    "description": "қазақ-тілі"
+  },
+  {
+    "room": "302",
+    "floor": "3",
+    "capacity": 25,
+    "assigned_class": "9A",
+    "manager": null,
+    "description": "қазақ-тілі"
+  },
+  {
+    "room": "303",
+    "floor": "3",
+    "capacity": 25,
+    "assigned_class": "8A",
+    "manager": null,
+    "description": "орыс-тілі"
+  },
+  {
+    "room": "304",
+    "floor": "3",
+    "capacity": 25,
+    "assigned_class": "8B",
+    "manager": "Ақырап Ақерке",
+    "description": "ағылшын"
+  },
+  {
+    "room": "305",
+    "floor": "3",
+    "capacity": 24,
+    "assigned_class": "8C",
+    "manager": "Таңатар Мадина",
+    "description": "ағылшын"
+  },
+  {
+    "room": "306",
+    "floor": "3",
+    "capacity": 28,
+    "assigned_class": "9B",
+    "manager": "Балтабай Жанболат",
+    "description": "тарих"
+  },
+  {
+    "room": "307",
+    "floor": "3",
+    "capacity": null,
+    "assigned_class": null,
+    "manager": "Қойшан Ырысжан",
+    "description": "көркем еңбек"
+  },
+  {
+    "room": "309",
+    "floor": "3",
+    "capacity": 23,
+    "assigned_class": null,
+    "manager": "Жадырасын Ернұр",
+    "description": "география"
+  },
+  {
+    "room": "310",
+    "floor": "3",
+    "capacity": 25,
+    "assigned_class": null,
+    "manager": "Қангерей Қанат",
+    "description": "құқық"
+  },
+  {
+    "room": "311",
+    "floor": "3",
+    "capacity": 22,
+    "assigned_class": null,
+    "manager": "Утенова Куралай",
+    "description": "қазақ-тілі"
+  }
+]
